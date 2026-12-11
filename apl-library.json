@@ -1,0 +1,20 @@
+{
+  "name": "pystardog",
+  "package": "pystardog",
+  "version": "1.0.0",
+  "title": "مكتبة pystardog للغة APL",
+  "description": "مكتبة stardog للغة APL. كلمات عربية للغة APL تلف حزمة stardog.",
+  "entry": "pystardog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pystardog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pystardog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pystardog"
+}
